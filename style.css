@@ -1,6 +1,5 @@
 /* Your board style here */
-@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&family=Jacquard+12&family=Metamorphous&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Unkempt:wght@400;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&family=Unkempt:wght@400;700&display=swap');
 body {
   background-image: url("images/forest.jpg");
   background-repeat: no-repeat;
@@ -12,6 +11,29 @@ h1 {
   text-shadow: 5px 5px 3px rgb(36, 59, 36);
   font-size: 5rem;
   font-family: "Gorditas";
+}
+
+.info-container {
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 2rem;
+}
+
+.instructions-card {
+  background-color: rgba(129, 113, 89, 0.582);
+  border-radius: 7px;
+  border: 7px solid rgba(205, 221, 159, 0.726);
+  box-shadow: 3px 3px 7px rgb(36, 59, 36);
+  padding: 10px 30px;
+}
+
+.info-text {
+  font-size: 2rem;
+  color: palegreen;
+  text-shadow: 4px 4px 3px rgb(36, 59, 36);
+  font-family: "Unkempt";
 }
 
 .center-table {
