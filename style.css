@@ -1,0 +1,63 @@
+/* Your board style here */
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&family=Jacquard+12&family=Metamorphous&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Unkempt:wght@400;700&display=swap');
+
+body {
+  background-image: url("images/forest.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  color: palegreen;
+  text-shadow: 5px 5px 3px rgb(36, 59, 36);
+  font-size: 5rem;
+  font-family: "Gorditas";
+}
+
+.center-table {
+  display: flex;
+  align-items: center;
+}
+
+.racer-table {
+  margin: 2rem;
+}
+
+.racer-table tr {
+  padding: 1rem;
+  margin: 1rem;
+  border: 10px solid transparent;
+  border-color: darkolivegreen;
+}
+
+.racer-table td {
+  border-width: 2px;
+  border-color: green;
+  border-style: dotted;
+  width: 100vh;
+  height: 130px;
+  background-color: beige;
+}
+
+.racer-table td.active {
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#player1-race td.active {
+  background-image: url("images/Squirrel.png");
+}
+#player2-race td.active {
+  background-image: url("images/rabbit.png");
+}
+
+.racer-table td.running {
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+#player1-race td.running {
+  background-image: url("images/squirrel-run.png");
+}
+#player2-race td.running {
+  background-image: url("images/rabbit-run.png");
+}
